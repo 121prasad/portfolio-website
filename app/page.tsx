@@ -72,17 +72,20 @@ export default function Home() {
     </div>
 
     {/* RIGHT SIDE - PHOTO */}
-    <div className="flex justify-center relative">
-      <div className="absolute w-80 h-80 bg-blue-600 rounded-full blur-3xl opacity-20"></div>
+<div className="flex justify-center relative">
+  {/* Glow effect */}
+  <div className="absolute w-80 h-80 bg-blue-500 rounded-full 
+                  filter blur-3xl opacity-40 animate-pulse"></div>
 
-      <Image
-        src="/images/prasad.png"
-        alt="Prasad Tikkal"
-        width={320}
-        height={320}
-        className="rounded-full border-4 border-gray-800 shadow-2xl relative z-10 hover:scale-105 transition duration-500"
-      />
-    </div>
+  {/* Main Image */}
+  <Image
+    src="/images/prasad.png"
+    alt="Prasad Tikkal"
+    width={320}
+    height={320}
+    className="rounded-full border-4 border-gray-800 shadow-2xl relative z-10 hover:scale-105 transition duration-500"
+  />
+</div>
 
   </div>
 </section>
